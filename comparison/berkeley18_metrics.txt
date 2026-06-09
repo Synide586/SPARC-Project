@@ -1,0 +1,22 @@
+============================================================
+  COMPARISON METRICS: Berkeley_18
+============================================================
+  SPARC members             : 3067
+  Reference members         : 813  ('Proba' >= 0.5)
+  Matched in both           : 772
+  Missed  (ref not SPARC)   : 41
+  Extra   (SPARC not ref)   : 2295
+
+  Recall                    : 0.950  (95.0%)
+  Precision                 : 0.252  (25.2%)
+  F1 Score                  : 0.398
+
+  Tier breakdown (matched):
+    probable_member           : 103
+    secure_member             : 669
+
+  P_final (matched) mean    : 0.894
+  P_final (matched) median  : 0.919
+  P_final (extra)   mean    : 0.817
+  Mean match separation     : 0.000 arcsec
+============================================================

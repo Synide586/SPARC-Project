@@ -1,0 +1,43 @@
+=================================================================
+  THREE-WAY COMPARISON: Berkeley_18
+=================================================================
+  Datasets:
+    ML-MOC members    : 2458
+    SPARC  members    : 3067
+    Reference catalogue : 375  (membership probability >= 0.5)
+
+  ML-MOC vs CG18 Reference:
+    Matched           : 358
+    Missed            : 17
+    Recall            : 95.5%
+    Precision         : 14.6%
+    F1 Score          : 0.253
+    G mag range       : 11.7 to 19.9
+
+  SPARC vs CG18 Reference:
+    Matched           : 372
+    Missed            : 3
+    Recall            : 99.2%
+    Precision         : 12.1%
+    F1 Score          : 0.216
+    G mag range       : 9.7 to 19.7
+
+  SPARC improvement over ML-MOC:
+    Recall gain       : +3.7 percentage points
+    F1 change         : -0.037
+    Magnitude depth   : -0.2 mag deeper
+
+  ML-MOC / SPARC overlap:
+    Stars in both     : 2063
+    Only in ML-MOC    : 395
+    Only in SPARC     : 1004
+
+  Recovery of ML-MOC misses by SPARC:
+    Ref stars missed by ML-MOC  : 17
+    Of those, found by SPARC    : 16
+    Recovery rate               : 94.1%
+
+  Mean astrometry (members):
+    ML-MOC: pmRA=0.681  pmDEC=-0.224  plx=0.193
+    SPARC:  pmRA=0.681  pmDEC=-0.263  plx=0.195
+=================================================================

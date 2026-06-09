@@ -1,0 +1,22 @@
+============================================================
+  COMPARISON METRICS: NGC_7789
+============================================================
+  SPARC members             : 5273
+  Reference members         : 2986  ('Proba' >= 0.5)
+  Matched in both           : 2927
+  Missed  (ref not SPARC)   : 59
+  Extra   (SPARC not ref)   : 2346
+
+  Recall                    : 0.980  (98.0%)
+  Precision                 : 0.555  (55.5%)
+  F1 Score                  : 0.709
+
+  Tier breakdown (matched):
+    probable_member           : 284
+    secure_member             : 2643
+
+  P_final (matched) mean    : 0.917
+  P_final (matched) median  : 0.943
+  P_final (extra)   mean    : 0.784
+  Mean match separation     : 0.001 arcsec
+============================================================

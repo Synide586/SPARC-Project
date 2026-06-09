@@ -1,0 +1,43 @@
+=================================================================
+  THREE-WAY COMPARISON: NGC_7789
+=================================================================
+  Datasets:
+    ML-MOC members    : 3082
+    SPARC  members    : 5273
+    Reference (CG18)  : 2986  (Proba >= 0.5)
+
+  ML-MOC vs CG18 Reference:
+    Matched           : 2806
+    Missed            : 180
+    Recall            : 94.0%
+    Precision         : 91.0%
+    F1 Score          : 0.925
+    G mag range       : 9.8 to 18.0
+
+  SPARC vs CG18 Reference:
+    Matched           : 2927
+    Missed            : 59
+    Recall            : 98.0%
+    Precision         : 55.5%
+    F1 Score          : 0.709
+    G mag range       : 8.9 to 19.5
+
+  SPARC improvement over ML-MOC:
+    Recall gain       : +4.1 percentage points
+    F1 change         : -0.216
+    Magnitude depth   : +1.5 mag deeper
+
+  ML-MOC / SPARC overlap:
+    Stars in both     : 3027
+    Only in ML-MOC    : 55
+    Only in SPARC     : 2246
+
+  Recovery of ML-MOC misses by SPARC:
+    Ref stars missed by ML-MOC  : 180
+    Of those, found by SPARC    : 149
+    Recovery rate               : 82.8%
+
+  Mean astrometry (members):
+    ML-MOC: pmRA=-0.915  pmDEC=-1.952  plx=0.481
+    SPARC:  pmRA=-1.009  pmDEC=-1.876  plx=0.446
+=================================================================
